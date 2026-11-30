@@ -21,6 +21,9 @@ h1 em{font-style:normal;color:#7059e8}
 .primary-link{display:inline-flex;align-items:center;gap:22px;padding:15px 20px;border-radius:12px;background:#7059e8;color:#fff;text-decoration:none;font-size:13px;font-weight:750;box-shadow:0 14px 32px rgba(112,89,232,.25)}
 .primary-link span{font-size:18px}
 .secondary-link{color:#27314a;font-size:13px;font-weight:750;text-decoration:none}
+.tour-launch{margin-top:20px;padding:9px 13px;border:1px solid #cfc5ef;border-radius:10px;background:#fff;color:#4933a9;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.tour-launch:hover{background:#f6f2ff}
+.tour-launch:focus-visible{outline:2px solid #5841cf;outline-offset:3px}
 .hero-proof{display:flex;align-items:center;gap:14px;margin-top:52px;color:#8590a4;font-size:11px;font-weight:600}
 .avatar-stack{display:flex;padding-left:8px}
 .avatar-stack i{display:grid;place-items:center;width:29px;height:29px;margin-left:-8px;border:2px solid #f8f9fd;border-radius:50%;background:#dcd6fc;color:#5342a2;font-size:8px;font-style:normal;font-weight:800}

@@ -1,14 +1,23 @@
-import { Component, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { ReactiveFormsModule, FormControl, FormGroup, Validators } from '@angular/forms';
 import { MfButtonComponent, MfFieldComponent, MfFormCardComponent } from 'mofal-form';
+import { LearningAnchorDirective, LearningPanelComponent, LearningService } from 'mofal-form/learning';
 
 @Component({
   selector: 'app-root',
-  imports: [ReactiveFormsModule, MfButtonComponent, MfFieldComponent, MfFormCardComponent],
+  imports: [
+    ReactiveFormsModule,
+    MfButtonComponent,
+    MfFieldComponent,
+    MfFormCardComponent,
+    LearningAnchorDirective,
+    LearningPanelComponent,
+  ],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })
 export class App {
+  protected readonly learning = inject(LearningService);
   readonly submitted = signal(false);
   readonly success = signal(false);
   readonly form = new FormGroup({

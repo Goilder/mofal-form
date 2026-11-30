@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added the `mofal-form/learning` entry point for config-driven tours based on ngx-ui-tour.
+- Added a guided tour to the demo form and a launcher for running the renderer in Electron.
 - Added validation, theming, and accessibility guides.
 - Added a standalone offline study form as an interaction reference.
 

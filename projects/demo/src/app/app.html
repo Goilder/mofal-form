@@ -11,6 +11,9 @@
         <h1>Forms that feel<br /><em>effortless.</em></h1>
         <p class="hero-lead">A small, thoughtful component library for creating clean forms in Angular. Compose fields, add validation, and make every interaction feel polished.</p>
         <div class="hero-actions"><a class="primary-link" href="#quickstart">Get started <span>→</span></a><a class="secondary-link" href="#components">Explore components ↗</a></div>
+        @if (!success()) {
+          <button type="button" class="tour-launch" (click)="learning.start('contact-form')">Take the form tour</button>
+        }
         <div class="hero-proof"><span class="avatar-stack"><i>MF</i><i>UI</i><i>NG</i></span><span>Built for the forms you ship every day</span></div>
       </div>
       <div class="hero-demo">
@@ -21,11 +24,11 @@
           } @else {
             <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
               <div class="fields-row">
-                <mf-field name="name" label="Your name" placeholder="Alex Morgan" autocomplete="name" [required]="true" formControlName="name" [error]="submitted() && form.controls.name.invalid ? 'Please enter your name.' : ''" />
-                <mf-field name="email" label="Email address" type="email" placeholder="alex@example.com" autocomplete="email" [required]="true" formControlName="email" [error]="submitted() && form.controls.email.invalid ? 'Enter a valid email address.' : ''" />
+                <mf-field mfLearningAnchor="contact-name" name="name" label="Your name" placeholder="Alex Morgan" autocomplete="name" [required]="true" formControlName="name" [error]="submitted() && form.controls.name.invalid ? 'Please enter your name.' : ''" />
+                <mf-field mfLearningAnchor="contact-email" name="email" label="Email address" type="email" placeholder="alex@example.com" autocomplete="email" [required]="true" formControlName="email" [error]="submitted() && form.controls.email.invalid ? 'Enter a valid email address.' : ''" />
               </div>
-              <mf-field name="message" label="Your message" placeholder="Tell us a little about your project..." [required]="true" [multiline]="true" formControlName="message" [error]="submitted() && form.controls.message.invalid ? 'Please add a message.' : ''" />
-              <mf-button>Send message</mf-button>
+              <mf-field mfLearningAnchor="contact-message" name="message" label="Your message" placeholder="Tell us a little about your project..." [required]="true" [multiline]="true" formControlName="message" [error]="submitted() && form.controls.message.invalid ? 'Please add a message.' : ''" />
+              <mf-button mfLearningAnchor="contact-submit">Send message</mf-button>
               <p class="form-note">Simple by design. Styled to feel right.</p>
             </form>
           }
@@ -58,4 +61,5 @@ npm start
   </main>
   <footer><span class="brand"><span class="brand-mark">m<span>.</span></span><span>Mofal <strong>Form</strong></span></span><span>Thoughtful forms for Angular.</span><span>© 2026 Mofal Form</span></footer>
 </div>
+<mf-learning-panel />
 

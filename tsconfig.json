@@ -8,7 +8,8 @@
     "noPropertyAccessFromIndexSignature": true,
     "noImplicitReturns": true,
     "paths": {
-      "mofal-form": ["./dist/mofal-form"]
+      "mofal-form": ["./dist/mofal-form"],
+      "mofal-form/learning": ["./dist/mofal-form/learning"]
     },
     "noFallthroughCasesInSwitch": true,
     "skipLibCheck": true,

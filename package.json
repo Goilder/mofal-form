@@ -7,6 +7,7 @@
     "build": "ng build mofal-form && ng build demo",
     "build:lib": "ng build mofal-form",
     "build:demo": "ng build demo",
+    "build:electron": "npm run build:lib && ng build demo --base-href ./",
     "watch": "ng build mofal-form --watch --configuration development"
   },
   "private": true,
@@ -18,6 +19,7 @@
     "@angular/forms": "^21.2.0",
     "@angular/platform-browser": "^21.2.0",
     "@angular/router": "^21.2.0",
+    "ngx-ui-tour-core": "^16.0.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
